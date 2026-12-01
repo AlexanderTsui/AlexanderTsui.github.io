@@ -24,6 +24,7 @@ I'm now a Research Intern at AISphere. I will join the School of Software Techno
 
 <ul class="home-news">
   <li><em>2027.09</em>: Will join the <strong>School of Software Technology, Zhejiang University</strong> as a master's student.</li>
+  <li><em>2026.12</em>: <strong>ZipTok3D</strong> was accepted to <strong>AAAI 2027</strong>.</li>
   <li><em>2026.09</em>: Released <strong>ZipTok3D</strong>, a high-fidelity 3D tokenizer with compact token prefixes.</li>
   <li><em>2026.08</em>: Released <strong>Block3D</strong>, an efficient text-to-3D generation framework based on block-wise diffusion.</li>
   <li><em>2026.08</em>: Completed my remote research internship at <strong>Zhejiang University CAD&amp;CG Lab / ZIP Lab</strong>, focusing on 3D world models and text-to-3D generation.</li>
@@ -78,7 +79,7 @@ I'm now a Research Intern at AISphere. I will join the School of Software Techno
     <div class="paper-box-text">
       <p>
         <a class="PaperTitle" href="https://arxiv.org/abs/2609.01740" target="_blank" rel="noreferrer"><b>ZipTok3D: High-Fidelity 3D Tokenization with Compact Token Prefixes</b></a><br>
-        <span class="venue-card">arXiv, 2026</span><br>
+        <span class="venue-card">AAAI 2027</span><br>
         Mingda Lin, Weijie Wang, Zeyu Zhang, <strong><span class="author-highlight">Bowen Cui</span></strong>, Yefei He, Haoyu Zhao, Yuanyu He, Donny Y. Chen, Feng Chen, Bohan Zhuang<br>
         CAD&amp;CG Lab / ZIP Lab, Zhejiang University
       </p>
