@@ -25,7 +25,7 @@ I'm now a Research Intern at AISphere. I will join the School of Software Techno
 <!-- Keep the newest four entries in this list; move older entries to the collapsed archive. -->
 <ul class="home-news">
   <li><em>2027.09</em>: Will join the <strong>School of Software Technology, Zhejiang University</strong> as a master's student.</li>
-  <li><em>2026.12.24</em>: <strong>ZipTok3D</strong> was selected for an <strong>Oral presentation at AAAI 2027</strong>.</li>
+  <li><em>2026.12</em>: <strong>ZipTok3D</strong> was selected for an <strong>Oral presentation at AAAI 2027</strong>.</li>
   <li><em>2026.09</em>: Released <strong>ZipTok3D</strong>, a high-fidelity 3D tokenizer with compact token prefixes.</li>
   <li><em>2026.08</em>: Released <strong>Block3D</strong>, an efficient text-to-3D generation framework based on block-wise diffusion.</li>
 </ul>
