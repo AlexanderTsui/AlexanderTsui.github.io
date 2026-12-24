@@ -22,15 +22,21 @@ I'm now a Research Intern at AISphere. I will join the School of Software Techno
 
 # <i class="fas fa-newspaper section-icon" aria-hidden="true"></i> News
 
+<!-- Keep the newest four entries in this list; move older entries to the collapsed archive. -->
 <ul class="home-news">
   <li><em>2027.09</em>: Will join the <strong>School of Software Technology, Zhejiang University</strong> as a master's student.</li>
-  <li><em>2026.12</em>: <strong>ZipTok3D</strong> was selected for an <strong>Oral presentation at AAAI 2027</strong>.</li>
+  <li><em>2026.12.24</em>: <strong>ZipTok3D</strong> was selected for an <strong>Oral presentation at AAAI 2027</strong>.</li>
   <li><em>2026.09</em>: Released <strong>ZipTok3D</strong>, a high-fidelity 3D tokenizer with compact token prefixes.</li>
   <li><em>2026.08</em>: Released <strong>Block3D</strong>, an efficient text-to-3D generation framework based on block-wise diffusion.</li>
-  <li><em>2026.08</em>: Completed my remote research internship at <strong>Zhejiang University CAD&amp;CG Lab / ZIP Lab</strong>, focusing on 3D world models and text-to-3D generation.</li>
-  <li><em>2025.10</em>: Led the team to a <strong>National Second Prize</strong> in the 2025 China Robot Competition &amp; RoboCup China, Underwater Robot Water Cruise track.</li>
-  <li><em>2024.11</em>: Won a <strong>National Second Prize</strong> in the 2024 China Robot Competition &amp; RoboCup China, Underwater Robot Water Cruise track.</li>
 </ul>
+<details class="home-news-archive">
+  <summary style="cursor: pointer; font-weight: 600;">Older news (3)</summary>
+  <ul class="home-news">
+    <li><em>2026.08</em>: Completed my remote research internship at <strong>Zhejiang University CAD&amp;CG Lab / ZIP Lab</strong>, focusing on 3D world models and text-to-3D generation.</li>
+    <li><em>2025.10</em>: Led the team to a <strong>National Second Prize</strong> in the 2025 China Robot Competition &amp; RoboCup China, Underwater Robot Water Cruise track.</li>
+    <li><em>2024.11</em>: Won a <strong>National Second Prize</strong> in the 2024 China Robot Competition &amp; RoboCup China, Underwater Robot Water Cruise track.</li>
+  </ul>
+</details>
 
 <span class="anchor" id="research"></span>
 
